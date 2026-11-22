@@ -10,7 +10,7 @@
 <p align="center">
   <strong>🌐 Visit My Portfolio</strong>
   <br> <br>
-  <a href="https://kyush-portfolio.vercel.app/">
+  <a href="https://kyush-portfolio.vercel.app/" target="_blank">
     <img src = "portfolio.png" height = 70px width = 70px>
   </a>
 </p>
